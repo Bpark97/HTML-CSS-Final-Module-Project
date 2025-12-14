@@ -1,0 +1,307 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgba(8, 8, 8, 1);
+
+}
+
+main{
+    display: flex;
+    flex-direction: row;
+    justify-content:center ;
+    width: 100%;
+    gap: 32px;
+    
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    margin-right: 85px ;
+    height: 70px;
+    margin-left: 85px;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+    background-color:#1B1B1B ;
+    gap: 95px;
+    
+}
+
+.left-section{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin-left: 95px;
+    margin-top: 24px;
+    margin-bottom: 28px;
+    gap: 70px;
+    width: 712px;
+    height: 18px;
+
+    
+    
+}
+
+.left-section ul{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    text-decoration: none;
+    list-style: none;
+    gap: 70px;
+    
+    
+    
+}
+
+.left-section ul a{
+    display: flex;
+    font-family: "IBM Plex Mono";
+    font-weight: 400;
+    font-size: 14px;
+    letter-spacing: 1%;
+    gap: 10px;
+    text-decoration: none;
+    line-height: 100%;
+    vertical-align: bottom;
+    color: #9C9C9C;
+}
+
+.left-section ul a:hover{
+    color: blue;
+}
+
+.right-section{
+    display: flex;
+    justify-content: center;
+    background-color: #1B1B1B;
+    margin-top: 26px;
+    margin-right: 95.46px;
+    margin-bottom: 27px;
+    gap:25px ;
+    width: 107.54px;
+    height: 17px;
+    
+
+}
+
+
+.about{
+    display: flex;
+    flex-direction: column;
+    width: 538px;
+    height: 247px;
+    margin-top: 131px;
+    margin-left: 210px;
+    
+}
+
+.about .name{
+    display: flex;
+    flex-direction: row;
+    width: 426px;
+    height: 72px;
+    padding: 10px 0px 10px;
+    
+}
+
+.about h1 {
+    font-size: 44px;
+    color: white;
+    font-weight: 800;
+    line-height: 100%;
+    vertical-align: bottom;
+    font-family: "raleway";
+    
+}
+
+.about .description{
+    color: #9C9C9C;
+    width:492px ;
+    height: 72px;
+    gap: 10px;
+    font-family: "ibm plex mono";
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 24px;
+    letter-spacing: 1%;
+    margin-top: 10px;
+    padding-right: 70px;
+}
+
+.about .btn{
+    width: 307.89px;
+    height: 63px;
+    border-radius: 4px;
+    border: 1px solid #62BA1B;
+    background-color: #3F8E00;
+    padding: 21px 64px 21px 64px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+    box-shadow: 0px 8px 30px 0px rgba(63, 142, 0, 0.5);
+}
+
+.about .btn p{
+    font-size:15px;
+    font-family: "ibm plex mono";
+    font-weight: 700;
+    line-height: 100%;
+    vertical-align: bottom;
+    color: #FFFFFF;
+    width: 200px;
+    height: 21px;
+    display: flex;
+    align-items: center;
+    
+    
+}
+
+.about .btn img {
+    margin-left: 10px;
+    width: 5.89px;
+    height: 10px;
+    
+    
+}
+.photo-container{
+    width: 100%;
+    margin-left: 80px;
+}
+.photo{
+    display: flex;
+    width: 350px;
+    height: 350px;
+    overflow: hidden;
+    border-radius: 50%;
+    margin-top:80px ;
+    margin-right:180px;
+    
+}
+
+.photo img{
+    width: 350px;
+    height: 643px;
+    
+}
+
+.worked-with{
+    display: flex;
+    width: 93px;
+    height: 18px;
+    margin-left: 180px;
+    justify-content: center;
+    
+
+}
+
+.worked-with h2 {
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 100%;
+    vertical-align: bottom;
+    font-family: "ibm plex mono";
+
+}
+
+.company-logos{
+    display: flex;
+    margin-top:20px ;
+    width: 865px;
+    height: 60px;
+    margin-right: 180px;
+    margin-left: 180px;
+    margin-bottom: 45px;
+    align-items: center;
+    gap: 30px;
+    justify-content: space-between;
+    
+
+}
+
+.company-logos img{
+    display: flex;
+    justify-content: center;
+    border: 1px solid #1B1B1B;
+    border-radius:6px ;
+    padding: 20px;
+    
+}
+
+footer{
+    margin-top: 57px;
+}
+
+.company-logos .clickup{
+    width: 135px;
+    height: 60px;
+    padding: 15px 30px;
+}
+
+.company-logos .dropbox{
+    width: 135px;
+    height: 60px;
+    padding-top: 10px;
+    padding: 15px 30px;
+    
+}
+
+.company-logos .paychex{
+    width: 135px;
+    height: 60px;
+    padding: 15px 30px;
+}
+
+.company-logos .elastic{
+    width: 135px;
+    height: 60px;
+    padding: 15px 30px;
+}
+
+.company-logos .stripe{
+    width: 135px;
+    height: 60px;
+    padding: 15px 30px;
+}
+
+.btn:hover{
+    background-color: blue;
+}
+
+@media  screen and (min-width: 1290px) {
+
+    .photo-container{
+        margin-left: 70px;
+    }
+
+    footer{
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .company-logos{
+        margin-left: 0px;
+        margin-right: 0px;
+    }
+
+    .worked-with{
+        margin: 0px;
+    }
+
+    .about{
+        margin-left: 500px;
+    }
+    
+}
+
